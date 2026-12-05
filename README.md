@@ -7,7 +7,7 @@ Reduces visual clutter from hero spells by simplifying particle effects and disa
 
 ## Requirements
 
-- Tested with **Minify 2rc4** and **2rc7**.
+- Tested with **Minify 2.0.2**.
 - Enable the built-in **Minify Spells & Items** mod alongside this mod.
 
 ## Install
@@ -20,7 +20,7 @@ Enable **Minify Spells & Items** and **Minimize Hero Spells**, then apply your M
 
 - `src/manifest.json`: mod metadata and dependency.
 - `src/blacklist.txt`: particle effects to disable, with comments describing the changes.
-- `src/files/`: 134 compiled particle replacements and one model.
+- `src/files/`: 144 compiled particle replacements.
 - `src/notes.md`: description for the Minify UI.
 - `src/preview.png`: in-game screenshot used by the community registry.
 

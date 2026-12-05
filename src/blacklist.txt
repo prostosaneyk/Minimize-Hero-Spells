@@ -38,6 +38,18 @@ particles/units/heroes/hero_ancient_apparition/ancient_ice_vortex_f.vpcf_c
 particles/units/heroes/hero_ancient_apparition/ancient_ice_vortex_g.vpcf_c
 particles/units/heroes/hero_ancient_apparition/ancient_ice_vortex_i.vpcf_c
 
+# Bristleback - Quill Spray
+# Keeps the spray itself and the short burst of quills on the hit, drops the up to 60 quill models
+# that stay stuck in every hero and creep with stacks, with their glow.
+particles/units/heroes/hero_bristleback/bristleback_quill_spray_hit.vpcf_c
+particles/units/heroes/hero_bristleback/bristleback_quill_spray_hit_glow.vpcf_c
+particles/units/heroes/hero_bristleback/bristleback_quill_spray_hit_creep.vpcf_c
+particles/units/heroes/hero_bristleback/bristleback_quill_spray_hit_glow_creeps.vpcf_c
+
+# Bristleback - Quill Spray, the flash on the target
+# Drops the flash of up to 32 sprites on every unit hit; the spray and the burst of quills on the hit stay.
+particles/units/heroes/hero_bristleback/bristleback_quill_spray_impact.vpcf_c
+
 # Crystal Maiden - Freezing Field
 # Keeps the snow and the explosions readable, with the snow recompiled to 128 sprites instead of 512,
 # drops the 1024-sprite snow layer, the caster snow and the smoke.
@@ -254,6 +266,13 @@ particles/units/heroes/hero_ember_spirit/ember_spirit_smolderb.vpcf_c
 particles/units/heroes/hero_enigma/enigma_midnight_pulse_b.vpcf_c
 particles/units/heroes/hero_enigma/enigma_midnight_pulse_light.vpcf_c
 
+# Fountain - regeneration aura
+# Drops the whole effect on a hero healing at the fountain: the glow, the mist, the smoke and the sparkles.
+particles/generic_gameplay/radiant_fountain_regen.vpcf_c
+particles/generic_gameplay/radiant_fountain_regen_happy.vpcf_c
+particles/generic_gameplay/radiant_fountain_regen_mist.vpcf_c
+particles/generic_gameplay/radiant_fountain_regen_smoke.vpcf_c
+
 # Gyrocopter - Call Down
 # Keeps both missiles, their smoke, the explosions and the target marker,
 # drops the 1024-trail spark burst of every explosion, the 256-sprite trail at 440/s
@@ -387,6 +406,14 @@ particles/units/heroes/hero_kunkka/kunkka_boat_splash_end.vpcf_c
 particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_e.vpcf_c
 particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf_c
 particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf_c
+
+# Kunkka - Admiral's Rum
+# Keeps the glow on Kunkka and the puddle under him that show he is under Rum, drops the floating bubbles with the
+# up to 292 sprites popping out of them, the burst of up to 111 sprites and the splash at 30/s.
+particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf_c
+particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf_c
+particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf_c
+particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf_c
 
 # Largo - Frogstomp
 # Keeps the area ring, the froglings, the projectile and the drum ring of every beat,
@@ -582,6 +609,12 @@ particles/units/heroes/hero_pangolier/pangolier_tailthump_hero_energy.vpcf_c
 particles/units/heroes/hero_pangolier/pangolier_tailthump_cast.vpcf_c
 particles/units/heroes/hero_pangolier/pangolier_shard_rollup_magic_immune_b.vpcf_c
 particles/units/heroes/hero_pangolier/pangolier_luckyshot_disarm_impact.vpcf_c
+
+# Parasma and Witch Blade - debuff on the target
+# Both items put the same debuff on the target. Minify Spells & Items already blanks its b, steps2 and sticky layers;
+# this drops the arcs and the trails, the glow under them stays as the mark of the debuff.
+particles/items3_fx/witch_blade_debuff_arcs.vpcf_c
+particles/items3_fx/witch_blade_debuff_c.vpcf_c
 
 # Phoenix - Supernova
 # Keeps one ray per unit, recompiled to 24 trails instead of 128 at 200/s,
@@ -870,14 +903,6 @@ particles/units/heroes/hero_snapfire/hero_snapfire_ult_ground_bloom.vpcf_c
 particles/units/heroes/hero_sniper/sniper_shrapnel_impacts_b.vpcf_c
 particles/units/heroes/hero_sniper/sniper_shrapnel_impacts_c.vpcf_c
 particles/units/heroes/hero_sniper/sniper_shrapnel_impacts_e.vpcf_c
-
-# Tinker - March of the Machines, the cosmetic versions
-# `Minify Spells & Items` already blanks the smoke, the spawn and the destruction of the default
-# machines; these are the same layers of the Rollermaw and Cosmic Calling sets, which it misses.
-particles/econ/items/tinker/tinker_motm_rollermaw/tinker_machine_smoke.vpcf_c
-particles/econ/items/tinker/tinker_motm_rollermaw/tinker_machine_destroy.vpcf_c
-particles/econ/items/tinker/tinker_motm_rollermaw/tinker_rollermaw_spawn.vpcf_c
-particles/econ/items/tinker/tinker_motm_rollermaw/tinker_machine_spawn_bb.vpcf_c
 
 # Underlord - Firestorm (Q)
 # Keeps the falling chunks, their impacts and the ground marker of the build-up readable,
